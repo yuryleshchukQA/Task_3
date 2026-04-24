@@ -2,10 +2,6 @@
 
 Selenium + pytest + Allure. Page Object: страницы в `pages/`, локаторы в `locators/`. Пользователь для сценариев создаётся через API (`methods/auth_api.py`), после теста удаляется.
 
-## Стек
-
-- Python 3
-- pytest, selenium, requests, allure-pytest (драйверы подставляет встроенный Selenium Manager)
 
 ## Установка
 
@@ -14,8 +10,6 @@ python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
-
-Нужны **Chrome и Firefox**; каждый тест прогоняется в обоих (см. `tests/conftest.py`). Драйверы подбирает **Selenium Manager** (входит в Selenium 4+), без запросов к GitHub как у webdriver-manager.
 
 Сырые данные для Allure пишутся в `allure-results` (папка очищается перед прогоном, см. `pytest.ini`).
 
